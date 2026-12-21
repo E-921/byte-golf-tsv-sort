@@ -1,0 +1,2 @@
+a = require('fs');
+r=r=>r.split('\t')[1].replace(/\d+/g,a =>a.padStart (99, 0)),a.writeFileSync(a.globSync('/input/*')[0].replace(/in/g,'out'),a.readFileSync(a.globSync('/input/*')[0], 'utf8').slice(0, -1).split('\n').sort((a,c) =>(r(a)>r(c))-(r(a)<r(c))).join('\n') + '\n')
