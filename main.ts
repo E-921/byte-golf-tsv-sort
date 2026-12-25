@@ -1,2 +1,2 @@
 r=r=>r.split('\t')[1].replace(/\d+/g,r=>r.padStart (99, 0));
-with(require('fs')) writeFileSync(globSync('/input/*')[0].replace(/in/g,'out'),readFileSync(globSync('/input/*')[0], 'utf8').slice(0, -1).split('\n').sort((a, c) =>r(a) <r(c) ?-1: 1).join('\n') + '\n')
+with(require('fs')) writeFileSync(globSync('/input/*')[0].replace(/in/g,'out'),readFileSync(globSync('/input/*')[0], 'utf8').slice(0, -1).split('\n').sort((a, c) =>r(a) >=r(c)|| -1).join('\n') + '\n')
